@@ -1,0 +1,3 @@
+What accessibility challenges did you face, and how did you address them? I mainly had issues with formatting my curly brackets and I kept recieving errors. After trial and error I found my flow of using my brackets correctly to reduce problems in my terminal.
+How did you ensure that your design was responsive and accessible to all users? On my webpage all colors are subtle to the eye yet still accessible. 
+What tools or resources did you find most helpful during this project? I found the split screen feature on VS Code for this project very useful. I didnt have to keep finding webpage tab, split screen eleminated that step.
