@@ -1,0 +1,141 @@
+header {
+    grid-column: 1 / -1;
+    display: flex;
+    gap: 20px;
+    flex-direction: column-reverse;
+    align-items: center;
+   
+.button-style {
+    background-color: #0f766e;
+    color: white;
+    padding: 10px 18px;
+    text-decoration: underline;
+    border-radius: 6px;
+    display: inline-block;
+}
+
+.button-style:hover {
+    background-color: #115e59;
+}
+    .logo{
+display:flex;
+align-items:center;
+justify-content: center;
+gap:10px;
+}
+
+.logo svg{
+flex-shrink:0;
+}
+}
+
+nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+    font-size: x-large;
+
+nav a {
+
+color:white;
+text-decoration:none;
+font-weight:bold;
+font-size: x-large;
+}
+
+nav a:hover{
+color:#ffd166;
+}
+
+nav a:focus{
+outline:3px solid #ffd166;
+outline-offset:3px;
+}
+}
+
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: large;
+    color: antiquewhite;
+    margin: 0;
+    padding: 20px;
+    background-color: rgb(113, 149, 226);
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+    .flex-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0px;
+    flex-wrap: wrap;
+}
+
+a:focus, button:focus, input:focus {
+    outline: 2px solid rgb(123, 98, 52);
+}
+
+.item {
+    background-color: teal;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: x-large;
+}
+
+footer{
+background:#0f766e;
+padding:30px;
+margin-top:40px;
+color:white;
+}
+
+.footer-container{
+display:flex;
+justify-content:space-between;
+flex-wrap:wrap;
+gap:30px;
+}
+
+.footer-container h3{
+margin-top:0;
+}
+
+footer a{
+color:white;
+text-decoration:none;
+}
+
+footer a:hover{
+text-decoration:underline;
+}
+
+.social-btn{
+display:inline-block;
+background:#2563eb;
+padding:8px 14px;
+border-radius:6px;
+margin-right:10px;
+margin-top:5px;
+}
+
+.social-btn:hover{
+background:#1d4ed8;
+}
+
+.copyright{
+text-align:center;
+margin-top:20px;
+font-size:14px;
+}
+/* :hover {
+    background-color: rgb(113, 149, 226);
+    color: white;
+    justify-content: center; 
+    align-self: auto;   
+    } */

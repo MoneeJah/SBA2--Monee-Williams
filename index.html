@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Accessible Design Co.</title>
+</head>
+
+<body>
+<header>
+    <div class="logo">
+
+<svg width="65" height="65" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Accessible Design Co logo">
+
+  <!-- background circle -->
+  <circle cx="60" cy="60" r="52" fill="#0f766e"/>
+
+  <!-- cursor arrow -->
+  <polygon points="40,30 40,85 55,70 70,100 82,95 66,65 85,65"
+           fill="white"/>
+
+  <!-- small accessibility dot -->
+  <circle cx="85" cy="35" r="7" fill="#60a5fa"/>
+
+</svg>
+
+<h1>Accessible Design Co.</h1>
+
+</div>
+
+    <nav>
+        <ul>
+            <li><a href="#" class="social-btn">Home</a></li>
+<li><a href="#" class="social-btn">About</a></li>
+<li><a href="#" class="social-btn">Services</a></li>
+<li><a href="#" class="social-btn">Contact Us</a></li>
+        </ul>
+    </nav>
+</header>
+
+   
+
+    <main>
+        
+            <p>Welcome to Accessible Design Co. accessible, crediable, reliable, simple. Check out our services and products that are designed to be accessible for all! We are committed to making the world more accessible each day.and products made for users like you. 
+                </p>
+                <div class="flex-container">
+                    <div class="item"><img
+                            src="https://storage.googleapis.com/2rm-hosted-assets/two-rivers-marketing/blog-images/Designing-for-Accessibility-1200x720.png"
+                            alt="accessible design image">
+                        <p></p>
+                    </div>
+                    <div class="item"><img
+                            src="data:image/png;base64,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"
+                            alt="accessible design image">
+                        <br>
+                        <p>About Us: 
+                            Here at Accessible Design Co. We provide exquisitely accessible products and services! Our accessibility is immaculate and dedicated to our clients and customers. We are committed to making the world more accessible each day.
+                        and equipped for all eyes.</p>
+                    </div>
+                    <div class="item"><img
+                            src="https://er.educause.edu/-/media/images/articles/2018/8/er18_5204_article_art/16x9-large.jpg?hash=F5C8B0A1CF48DA29F3B2F1F4D7F130D68C77C610"
+                            alt="accessible design image">
+                        <p>
+Services: 
+We provide a variety of services that are designed to be accessible for all! We have a wide range of products and services that are designed to be accessible for all! We are committed to making the world more accessible each day.
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </section>
+        <p>
+        <form action="#">
+    <h2>Accessible Design Co. Newsletter</h2>
+
+    <label for="name">Name</label>
+    <input id="name" type="text" required>
+
+    <label for="email">Email</label>
+    <input id="email" type="email" required>
+
+    <button type="submit">Subscribe</button>
+</form>
+            <footer>
+
+<div class="footer-container">
+
+<div class="contact">
+<h3>Contact Us</h3>
+<p>Email: <a href="mailto:info@accessibledesignco.com">info@accessibledesignco.com</a></p>
+<p>Phone: (123) 456-7890</p>
+</div>
+
+<div class="social">
+<h3>Follow Us</h3>
+
+<a href="#" aria-label="Visit our Facebook page" class="social-btn">Facebook</a>
+<a href="#" aria-label="Visit our Twitter page" class="social-btn">Twitter</a>
+<a href="#" aria-label="Visit our LinkedIn page" class="social-btn">LinkedIn</a>
+
+</div>
+
+</div>
+
+<p class="copyright">© 2026 Accessible Design Co. — All Rights Reserved.</p>
+
+</footer>
+</body>
+
+</html>
